@@ -1,0 +1,39 @@
+# ==========================
+# SEGURIDAD
+# ==========================
+.env
+.env.local
+*.env
+
+# ==========================
+# PYTHON / DJANGO
+# ==========================
+env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+.pytest_cache/
+
+# ==========================
+# FLUTTER / DART
+# ==========================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+android/local.properties
+
+# ==========================
+# IDEs / SISTEMA
+# ==========================
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
